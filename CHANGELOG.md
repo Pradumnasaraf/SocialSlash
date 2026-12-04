@@ -1,3 +1,12 @@
+## [1.7.1](https://github.com/Pradumnasaraf/SocialSlash/compare/v1.7.0...v1.7.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#65](https://github.com/Pradumnasaraf/SocialSlash/issues/65)) ([da05987](https://github.com/Pradumnasaraf/SocialSlash/commit/da05987c1d63108b7c2ef658f07743bb6e436f0b))
+
+
+
 # [1.7.0](https://github.com/Pradumnasaraf/SocialSlash/compare/v1.6.2...v1.7.0) (2023-06-26)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * add config folder and env POST support ([684c15b](https://github.com/Pradumnasaraf/SocialSlash/commit/684c15be8e810820a1f210590122c3d1e6ae755d))
-
-
-
-# [1.4.0](https://github.com/Pradumnasaraf/SocialSlash/compare/v1.3.0...v1.4.0) (2023-02-10)
-
-
-### Features
-
-* refactor the API ([#10](https://github.com/Pradumnasaraf/SocialSlash/issues/10)) ([8e3ef98](https://github.com/Pradumnasaraf/SocialSlash/commit/8e3ef985f084cbf3ee4f96ce26eb99f6a7ba765a))
 
 
 
